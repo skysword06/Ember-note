@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"D:\\\\Claude work\\\\Ember note\" -Force)",
+      "Bash(Select-Object -Property Name, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(Get-ChildItem -Recurse -Force)",
+      "Bash(Select-Object -First 100)",
+      "PowerShell(Get-ChildItem -Path \"D:\\\\Claude work\\\\Ember note\" -Recurse -Depth 3 | Where-Object { $_.Extension -in @\\('.vue', '.jsx', '.tsx', '.ts', '.js', '.json'\\) } | Select-Object -ExpandProperty FullName | Sort-Object)",
+      "PowerShell(Set-Location \"D:\\\\Claude work\\\\Ember note\\\\src\"; Get-ChildItem -Recurse | Where-Object {$_.Extension -in '.ts', '.tsx', '.js', '.jsx'} | Select-Object -ExpandProperty FullName)"
+    ]
+  }
+}
